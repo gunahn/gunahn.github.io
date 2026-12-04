@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>남들 다 하는 코딩, 나도 해야 되나? · 안건</title><meta name="description" content="치킨집 매출 분석과 홀수의 합 예시로 코딩이 무엇이고 왜 유용한지 소개하는 글이다."><meta name="author" content="안건">
+<link rel="canonical" href="https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/"><link rel="alternate" hreflang="ko" href="https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/"><link rel="alternate" hreflang="en" href="https://gunahn.github.io/writing/en/everyone-is-coding-do-i-have-to-too-b270/"><link rel="alternate" hreflang="x-default" href="https://gunahn.github.io/writing/en/everyone-is-coding-do-i-have-to-too-b270/">
+<meta property="og:type" content="article"><meta property="og:title" content="남들 다 하는 코딩, 나도 해야 되나? · 안건"><meta property="og:description" content="치킨집 매출 분석과 홀수의 합 예시로 코딩이 무엇이고 왜 유용한지 소개하는 글이다."><meta property="og:url" content="https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/"><meta property="og:site_name" content="안건의 글"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="alternate" type="application/rss+xml" title="안건의 글" href="/writing/ko/feed.xml">
+<link rel="stylesheet" href="/writing/assets/style.css?v=34092cd2"><meta property="article:published_time" content="2021-02-10"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/#article","headline":"남들 다 하는 코딩, 나도 해야 되나?","description":"치킨집 매출 분석과 홀수의 합 예시로 코딩이 무엇이고 왜 유용한지 소개하는 글이다.","datePublished":"2021-02-10","inLanguage":"ko","url":"https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/","mainEntityOfPage":"https://gunahn.github.io/writing/ko/everyone-is-coding-do-i-have-to-too-b270/","author":{"@id":"https://gunahn.github.io/writing/#gun-ahn"},"publisher":{"@id":"https://gunahn.github.io/writing/#gun-ahn"},"keywords":"코딩, 파이썬, 프로그래밍 입문, 인공지능, 코딩 교육","articleSection":["공대와 진로","공부와 성장"]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"안건의 글","item":"https://gunahn.github.io/writing/ko/"},{"@type":"ListItem","position":2,"name":"공대와 진로","item":"https://gunahn.github.io/writing/ko/topics/engineering/"},{"@type":"ListItem","position":3,"name":"남들 다 하는 코딩, 나도 해야 되나?"}]},{"@type":"Person","@id":"https://gunahn.github.io/writing/#gun-ahn","name":"Gun Ahn","alternateName":["안건","Geon Ahn"],"url":"https://gunahn.github.io/writing/en/about/","sameAs":["https://brunch.co.kr/@geonahn","https://www.threads.com/@gun.ahn.inspire","https://kshs20.tistory.com","https://gunahn.github.io/"]}]}</script></head><body>
+<header><a class="brand" href="/writing/ko/">안건의 글</a><a href="/writing/ko/" aria-current="page">전체 글</a><a href="/writing/ko/topics/">주제</a><a href="/writing/ko/search/">검색</a><a href="/writing/ko/about/">소개</a><a class="lang" href="/writing/en/everyone-is-coding-do-i-have-to-too-b270/" lang="en" hreflang="en">English</a></header>
+<main><article><div class="muted"><time datetime="2021-02-10">2021-02-10</time> · 읽는 데 5분 · <a href="/writing/en/everyone-is-coding-do-i-have-to-too-b270/" lang="en">Read in English</a></div>
+<h1>남들 다 하는 코딩, 나도 해야 되나?</h1><p class="lead">전세계는 지금 코딩 열풍</p>
+<ul class="chips"><li><a href="/writing/ko/topics/engineering/">공대와 진로</a></li><li><a href="/writing/ko/topics/study/">공부와 성장</a></li><li><a href="/writing/ko/topics/series-3c69a787/">연재: 공대에 가고 싶어졌습니다</a></li></ul>
+<div class="body"><p>코딩, 나도 해야 돼?</p>
+<p>코딩이라고 들어보았는가? 전 세계적으로 인공지능 열풍이 불고 코딩이 의무교육에도 포함되며 다들 한 번쯤은 들어봤을 법하다. 코딩의 활용도가 높아져 코딩이 개발자의 전유물이었던 시대는 지났다. 컴퓨터의 강점은 무엇일까? 컴퓨터는 사람이 한다면 귀찮을 수 있는 단순한 일을 굉장히 빠르고 정확하게 처리한다. 그렇기에 컴퓨터는 다양한 분야에서 다양한 가능성을 열어주고 있고 코딩을 배우는 사람도 많아졌다.</p>
+<p>코딩은 코드를 짜는 것이다. 코드는 무엇일까? 코드는 프로그램을 돌리는 문자다. 책을 쓰는 것은 저술이고 컴퓨터 언어로 컴퓨터에 일을 시키는 것은 코딩인 것이다. 물론 우리는 컴퓨터 언어를 쓰지 않고도 컴퓨터를 잘만 사용한다. 그럼 앞의 일은 무엇이 다른 것일까? 코딩을 통해 시키는 일은 좀 더 원초적인 일에 가깝다. 하지만 앞서 소개한 컴퓨터의 강점을 생각해본다면 이런 원초적인 일이 엄청난 무기가 될 수 있다.</p>
+<p>잠시 치킨집 사장이 되었다고 상상해 보자. 사람의 욕심은 끝이 없다고 치킨이 잘만 팔리지만 더 팔고 싶어서 전략을 짜려고 한다. 그래서 시간대별로 치킨이 언제 많이 팔리는지 분석해보려고 한다. 지난달 매출 자료는 준비해 뒀다. 하지만 특정 요일, 특정 시간대에 어떻게 팔리는지를 알고 싶다. 어떻게 해야 할까? 물론 엑셀을 이용해서 할 수는 있겠지만, 코딩에 대해 설명하기 위해 잠시 엑셀과 같은 프로그램은 배제하고 보자.</p>
+<p>이 시대가 어떤 시댄가. 바로 인공지능의 시대가 아닌가? 사장님은 이미 이름도 지어 뒀다. “애기야, 지난달 매출 좀 요일이랑 시간대별로 정리해서 보여줘.” 하면 컴퓨터가 알아서 잘 해 보려고 할 거다. 하지만 내일 날씨는 잘 알아도 아직 이런 문제까지는 준비가 안 되어 있을 가능성이 높다. 우리 애기가 “이런 일은 아직 잘 못해요.” 라고 답한다. 하지만 여기서 포기할 사장님이 아니다. 직접 키보드를 잡는다. 여기서 코딩이 나오게 되는 것이다.</p>
+<p>사장님이 하게 될 코딩을 간단히 그려 보자. 일단 애기에게 매출 자료가 어디 있는지를 알려 줘야 한다. 그리고 매출 자료에서 어느 부분이 시간을 뜻하고, 어느 부분이 매출을 뜻하는지 알려줘야 한다. 그리고 우리 애기에게 그래프를 잘 그릴 수 있는 친구를 소개해 줘야 한다. 이런 것들을 컴퓨터가 알아들을 수 있게 알려줘야 하고, 컴퓨터가 알아 듣는 언어를 컴퓨터 언어라고 부른다.</p>
+<p>이전에는 프로그래밍 언어 하면 c언어를 떠올렸을 것이다. 하지만 지금은 다르다. 많은 사람들이 파이썬을 사용한다. 파이썬은 직관적이고 쉽다. 그래서 처음 프로그래밍을 배울 때도 파이썬으로 많이들 시작한다. 파이썬은 간단히 한 줄만으로도 컴퓨터에 일을 시킬 수 있다. 훌륭하고 직관적인 계산기가 될 수도 있는 것이다. 예를 들어, 치킨을 먹다가 심심해서 홀수를 더해 보았다고 하자. 1과 3을 더하니 4가 나온다. 5까지 더하니 9가, 9까지 더하니 25가 나오는 것을 깨달은 순간 홀수의 합은 제곱수가 된다는 놀라운 사실을 발견한 것 같다. 이를 증명하기 전에 두 자릿수 혹은 그 이상에서도 되는 건지 확인해보고 싶을 수 있다.</p>
+<p>계산기 프로그램을 켰다. 기본 모드, 어림도 없다. 과학 모드로 간다. n까지 곱하는 팩토리얼은 보이지만 아무리 찾아도 n까지 더하는 시그마는 없다. 놀라운 수학적 사실을 발견할 수 있었지만 계산기가 도와주지 않아 그만두었다고 하자. 세상이 위대한 수학자를 잃은 슬픈 이야기일 수 있었지만 이건 사실 계산기의 문제라고 볼 수는 없다. 더하기 빼기 하라고 만든 건데 팩토리얼까지 해 주면 사실 고마워할 부분이다.</p>
+<p>&lt;공대에 가고 싶어졌습니다.&gt;는 좋은 출판사를 만나 책을 계약했습니다. 훨씬 더 다듬어지고, 편집되고 중간 중간 중요한 팁들도 많이 들어가 훨씬 보기 좋습니다. 아래 링크에서 많은 관심 부탁드립니다.</p>
+<p>예스24</p>
+<p><a href="https://url.kr/nilvgq" rel="noopener">https://url.kr/nilvgq</a></p>
+<p>서울공대 재학생들이 직접 쓴 중고등학교 시절 공부 이야기, 과 선택 이유, 졸업 후 진로까지서울대 공대생들이 직접 쓴 최초의 공대 특화 청소년 진로 자기계발서공대에 가고 싶은 학생들이 미</p>
+<p><a href="http://www.yes24.com/Product/Goods/105981090" rel="noopener">http://www.yes24.com/Product/Goods/105981090</a></p>
+<p>교보문고</p>
+<p><a href="https://url.kr/qmodlr" rel="noopener">https://url.kr/qmodlr</a></p>
+<p>이토록 솔직하고 리얼한 공대생들의 이야기는 처음이다! 서울공대 재학생들이 직접 쓴 중고등학교 시절 공부 이야기, 과 선택 이유, 졸업 후 진로까지 공대에 가고 싶은 학생들이 미리 알아 두</p>
+<p><a href="http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&amp;ejkGb=KOR&amp;barcode=9791129708168" rel="noopener">http://www.kyobobook.co.kr/product/detailViewKor.laf?mallGb=KOR&amp;ejkGb=KOR&amp;barcode=9791129708168</a></p>
+<p>알라딘</p>
+<p><a href="https://url.kr/53roj7" rel="noopener">https://url.kr/53roj7</a></p>
+<p>서울대학교 공과대학 우수학생센터 ‘공우’ 멤버인 재학생 및 졸업생 34명이 직접 집필에 참여한 이 책은, 고등학교 때 공대 진학을 선택한 이유부터 난이도 높기로 악명 높은 공대 학부 생활</p>
+<p><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=286001723" rel="noopener">https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=286001723</a></p>
+<p>인터파크</p>
+<p><a href="https://url.kr/cawthm" rel="noopener">https://url.kr/cawthm</a></p>
+<p><a href="http://book.interpark.com/product/BookDisplay.do?_method=detail&amp;sc.shopNo=0000400000&amp;sc.prdNo=354418858&amp;sc.saNo=003002001&amp;bid1=search&amp;bid2=product&amp;bid3=title&amp;bid4=001" rel="noopener">http://book.interpark.com/product/BookDisplay.do?_method=detail&amp;sc.shopNo=0000400000&amp;sc.prdNo=354418858&amp;sc.saNo=003002001&amp;bid1=search&amp;bid2=product&amp;bid3=title&amp;bid4=001</a></p>
+<p>서울대학교 공과대학 우수학생센터 10기 옥선교</p>
+</div>
+
+<p class="muted">처음 발행한 곳 <a href="https://brunch.co.kr/@geonahn/270">브런치</a>. </p></article>
+<nav class="pager"><a href="/writing/ko/studying-together-b269/"><span>← 이전 글</span>여럿이서 하는 공부</a><a class="next" href="/writing/ko/journey-to-becoming-a-know-it-all-doctor-b272/"><span>다음 글 →</span>척척박사가 되기 위한 여정</a></nav>
+<h2>같이 읽으면 좋은 글</h2><ol class="posts"><li><time datetime="2021-02-09">2021-02-09</time><a href="/writing/ko/studying-together-b269/">여럿이서 하는 공부</a><p>혼자 공부하길 좋아하던 학생이 대학에서 함께하는 공부의 시너지를 알게 된 이야기다.</p></li><li><time datetime="2021-02-08">2021-02-08</time><a href="/writing/ko/do-you-still-study-a-lot-in-college-b266/">대학교 가도 공부 많이 해요?</a><p>엄마가 대학교 가면 놀 수 있다 그랬는데...</p></li><li><time datetime="2021-02-06">2021-02-06</time><a href="/writing/ko/snu-students-guide-to-self-study-in-the-covid-era-b265/">서울대생이 알려주는 코로나 시대의 독학 방법</a><p>혼자 공부하기 막막한 학생들에게</p></li></ol></main>
+<footer>© 안건 · <a href="/writing/ko/feed.xml">RSS</a> · <a href="https://brunch.co.kr/@geonahn">Brunch</a> · <a href="https://www.threads.com/@gun.ahn.inspire">Threads</a> · <a href="https://gunahn.github.io/">gunahn.github.io</a></footer></body></html>
